@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --deere-green: #367c2b;
+    --deere-green-dark: #1b4513;
+    --deere-green-darker: #0d2209;
+    --deere-yellow: #ffde00;
+    --deere-yellow-hover: #f0cf00;
+  }
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d120d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #254020;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #367c2b;
+}
+
+/* Pulse radar and grid styling */
+.tech-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(54, 124, 43, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(54, 124, 43, 0.08) 1px, transparent 1px);
+}
+
+.radar-sweep {
+  background: conic-gradient(from 0deg at 50% 50%, rgba(54, 124, 43, 0) 0deg, rgba(255, 222, 0, 0.25) 300deg, rgba(54, 124, 43, 0.6) 360deg);
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+    filter: drop-shadow(0 0 12px rgba(255, 222, 0, 0.4));
+  }
+  50% {
+    opacity: 0.85;
+    filter: drop-shadow(0 0 24px rgba(255, 222, 0, 0.8));
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 6s ease-in-out infinite;
+}
